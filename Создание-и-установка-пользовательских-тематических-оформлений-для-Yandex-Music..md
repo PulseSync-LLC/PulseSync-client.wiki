@@ -41,7 +41,7 @@
 * Переменная `--ym-background-color-primary-enabled-content` используется для управления цветом в поле content приложения Yandex Music. Управление цветом аналогично предыдущей переменной.
 * Переменная `--ym-background-color-primary-enabled-popover` используется для управления цветом в поле popover приложения Yandex Music. Управление цветом аналогично предыдущей переменной.
 * Переменная `--ym-background-color-primary-enabled-vibe` используется для управления градиентом в поле vibe приложения Yandex Music. Управляется через стандартную CSS конструкцию `linear-gradient()`.
-
+* Другие переменные для кастомизации вы можете посмотреть в приложении Yandex Music через `DevTools` (`Ctrl+R`).
 
 <p align="center">
    <a href="https://discord.gg/qy42uGTzRy">
