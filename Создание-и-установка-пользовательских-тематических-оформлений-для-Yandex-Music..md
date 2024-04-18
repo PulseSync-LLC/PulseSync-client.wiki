@@ -48,7 +48,25 @@
 * Переменная `--ym-background-color-primary-enabled-popover` используется для управления цветом в поле `popover` приложения Yandex Music. Управление цветом аналогично предыдущей переменной.
 * Переменная `--ym-background-color-primary-enabled-vibe` используется для управления градиентом в поле `vibe` приложения Yandex Music. Управляется через стандартную CSS конструкцию `linear-gradient()`.
 * Другие переменные для кастомизации вы можете посмотреть в приложении Yandex Music через `DevTools` (`Ctrl+Shift+I`).
-
+* YMusic DRPC так же вводит новый класс `YMDRPC` для возможности кастомизации надписи `YMusic-DRPC 2.0.5`. Пример использования:
+>```
+> .YMDRPC {
+>     visibility: hidden;
+> }
+>
+> .YMDRPC:after {
+>     visibility: visible;
+>     position: absolute;
+>     font-family: "YS Text", sans-serif;
+>     font-size: 14px;
+>     font-weight: 600;
+>     top: 15px;
+>     left: 74px;
+>     content: "YOURSTEXT";
+>     color: rgb(219 255 254);
+> }
+>```
+>> В данном примере скрывается первоначальный элемент, затем отображается элемент с измененными значениями текста, расположения, шрифта и цвета. 
 <p align="center">
    <a href="https://discord.gg/qy42uGTzRy">
       <img width="45%" alt="1" src="https://github.com/Maks1mio/YMusic-DRPC/assets/72875762/24167662-84fe-4089-9192-95af25836aec">
